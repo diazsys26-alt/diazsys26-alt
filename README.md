@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hola, soy Adriano 
 
-<!--
-**diazsys26-alt/diazsys26-alt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudiante de Ingeniería de Sistemas.
 
-Here are some ideas to get you started:
+Me interesa el desarrollo de software, la ciberseguridad y la inteligencia artificial. Actualmente estoy desarrollando proyectos para fortalecer mis habilidades en programación y diseño de sistemas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tecnologías
+- **Lenguajes:** Python, Dart, Java, SQL
+- **Desarrollo:** Flutter, FastAPI
+- **Hardware:** ESP32-CAM
+- **Herramientas:** Git, GitHub, SQL Server
+
+### 🚀 Proyecto destacado
+
+**AEGIS-ID**
+
+Sistema inteligente de monitoreo y control de accesos que integra:
+- Aplicación móvil desarrollada con Flutter.
+- Backend con FastAPI.
+- Cámara ESP32-CAM.
+- Detección de objetos mediante YOLO.
+- Gestión de información y accesos.
+
+### 🎯 Objetivo
+Seguir desarrollando proyectos enfocados en software seguro, ciberseguridad e inteligencia artificial.
