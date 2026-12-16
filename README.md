@@ -1,25 +1,39 @@
 # Hola, soy Adriano 
 
- Estudiante de Ingeniería de Sistemas.
+🎓 Estudiante de Ingeniería de Sistemas | Perú
 
-Me interesa el desarrollo de software, la ciberseguridad y la inteligencia artificial. Actualmente estoy desarrollando proyectos para fortalecer mis habilidades en programación y diseño de sistemas.
+Me interesa el desarrollo de software, la ciberseguridad y la inteligencia artificial. Me gusta aprender construyendo proyectos prácticos, explorando nuevas tecnologías y fortaleciendo mis habilidades como desarrollador.
 
-###  Tecnologías
-- **Lenguajes:** Python, Dart, Java, SQL
-- **Desarrollo:** Flutter, FastAPI
-- **Hardware:** ESP32-CAM
-- **Herramientas:** Git, GitHub, SQL Server
+##  Tecnologías y herramientas
 
-###  Proyecto destacado
+- **Lenguajes:** Python, Dart, Java y SQL.
+- **Desarrollo:** Flutter y FastAPI.
+- **Bases de datos:** SQL Server y SQLite.
+- **Hardware:** ESP32-CAM.
+- **Herramientas:** Git, GitHub y Visual Studio Code.
 
-**AEGIS-ID**
+##  Proyectos destacados
 
-Sistema inteligente de monitoreo y control de accesos que integra:
+### AEGIS-ID
+Sistema de monitoreo y control de accesos que integra:
 - Aplicación móvil desarrollada con Flutter.
-- Backend con FastAPI.
+- Backend desarrollado con FastAPI.
 - Cámara ESP32-CAM.
 - Detección de objetos mediante YOLO.
 - Gestión de información y accesos.
 
-###  Objetivo
-Seguir desarrollando proyectos enfocados en software seguro, ciberseguridad e inteligencia artificial.
+**Repositorio:** [AEGIS-ID](https://github.com/diazsys26-alt/AEGIS-ID)
+
+### SentinelLog
+Proyecto desarrollado en Python enfocado en el análisis de registros de seguridad y la identificación de actividad sospechosa.
+
+**Repositorio:** [SentinelLog](https://github.com/diazsys26-alt/SentinelLog)
+
+##  Objetivos
+
+- Fortalecer mis conocimientos en programación.
+- Aprender sobre ciberseguridad y seguridad de aplicaciones.
+- Desarrollar software seguro y funcional.
+- Construir proyectos prácticos que demuestren mi aprendizaje.
+
+---
